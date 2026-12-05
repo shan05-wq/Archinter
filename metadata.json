@@ -1,0 +1,8 @@
+{
+  "name": "Archinter — Architecture & Interior Design",
+  "description": "Bespoke residential and commercial interior architecture, custom millwork, and curated furnishings by Archinter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
